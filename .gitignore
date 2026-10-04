@@ -1,3 +1,4 @@
+.env
 *.log
 .phpactor.json
 .phpunit.result.cache
