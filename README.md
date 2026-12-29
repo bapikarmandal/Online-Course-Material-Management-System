@@ -17,6 +17,33 @@
 
 ---
 
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Key Features](#key-features)
+- [Tech Stack](#tech-stack)
+  - [Backend](#backend)
+  - [Frontend](#frontend)
+  - [Database](#database)
+  - [Tools](#tools)
+- [Modules](#modules)
+  - [Admin Module](#admin-module)
+  - [User/Student Module](#userstudent-module)
+- [Installation and Setup](#installation-and-setup)
+  - [1. Clone the repository](#1-clone-the-repository)
+  - [2. Go to the project folder](#2-go-to-the-project-folder)
+  - [3. Install PHP dependencies](#3-install-php-dependencies)
+  - [4. Create environment file](#4-create-environment-file)
+  - [5. Generate application key](#5-generate-application-key)
+  - [6. Configure database](#6-configure-database)
+  - [7. Run database migration](#7-run-database-migration)
+  - [8. Start the development server](#8-start-the-development-server)
+- [Project Workflow](#project-workflow)
+- [Folder Structure](#folder-structure)
+- [Future Enhancements](#future-enhancements)
+- [Author](#author)
+- [Support](#support)
+
 ## Project Overview
 
 **Online Course Material Management System** is a web-based e-learning platform built to help students and admins manage course materials in a clean and organized way.
